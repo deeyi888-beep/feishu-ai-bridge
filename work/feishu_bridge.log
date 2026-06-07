@@ -1,0 +1,4 @@
+{"at":"2026-06-07T08:13:34.849Z","type":"command_received","event_id":"test_1780820014848","command":{"ok":true,"commandText":"生成小红书文案","style":"Corporate Core","topic":"极简白衬衫的10种穿法","sync":true}}
+{"at":"2026-06-07T08:13:34.849Z","type":"dry_bot_reply","chat_id":"oc_local_test","text":"收到，开始生成：极简白衬衫的10种穿法"}
+{"at":"2026-06-07T08:13:34.850Z","type":"dry_bot_reply","chat_id":"oc_local_test","text":"✅ 穿搭灵感已存入表格\n选题：Corporate Core｜极简白衬衫的10种穿法\nrecord_id：dry_cc6fb669"}
+{"at":"2026-06-07T08:13:34.850Z","type":"command_done","event_id":"test_1780820014848","title":"Corporate Core｜极简白衬衫的10种穿法","record_id":"dry_cc6fb669","source":"fallback_template"}

@@ -1,0 +1,14 @@
+{
+  "ok": true,
+  "refresh_ok": true,
+  "read_record_ok": true,
+  "read_record_http_status": 200,
+  "read_record_code": 0,
+  "read_record_msg": "success",
+  "record_id": "recvlAJ0D2DwlF",
+  "title": "Corporate Core｜极简白衬衫的100种穿法",
+  "has_refresh_token_after_refresh": true,
+  "expires_at": "2026-06-06T20:37:26.848Z",
+  "refresh_expires_at": "2026-06-13T18:37:26.848Z",
+  "token_path": "/Users/dee/Documents/Codex/2026-06-02/api-app-id-15821855835-app-secret/work/feishu_user_token.json"
+}

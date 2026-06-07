@@ -1,0 +1,8 @@
+{
+  "started_at": "2026-06-07T08:28:09.462Z",
+  "port": 8791,
+  "host": "0.0.0.0",
+  "event_url": "http://0.0.0.0:8791/feishu/events",
+  "health_url": "http://0.0.0.0:8791/health",
+  "dry_run": true
+}
